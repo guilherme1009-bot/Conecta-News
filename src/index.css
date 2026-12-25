@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white text-ink font-sans antialiased;
+    font-feature-settings: 'cv11', 'ss01';
+    line-height: 1.6;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display text-ink;
+    line-height: 1.2;
+  }
+
+  a {
+    @apply transition-colors;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-brand ring-offset-2 ring-offset-white;
+  }
+
+  ::selection {
+    @apply bg-brand-100 text-ink;
+  }
+}
+
+@layer components {
+  .container-portal {
+    @apply mx-auto w-full max-w-portal px-4 sm:px-6 lg:px-8;
+  }
+
+  .editorial-link {
+    @apply text-brand-700 underline-offset-2 hover:text-brand-600 hover:underline;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-md px-4 py-2.5 text-sm font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-60;
+  }
+  .btn-primary {
+    @apply btn bg-brand text-white hover:bg-brand-700;
+  }
+  .btn-secondary {
+    @apply btn border border-ink-200 bg-white text-ink hover:bg-ink-50;
+  }
+  .btn-ghost {
+    @apply btn text-ink-700 hover:bg-ink-50;
+  }
+  .btn-dark {
+    @apply btn bg-ink text-white hover:bg-ink-800;
+  }
+
+  .input {
+    @apply w-full rounded-md border border-ink-200 bg-white px-3.5 py-2.5 text-sm text-ink placeholder:text-ink-400 focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand-100;
+  }
+  .label {
+    @apply mb-1.5 block text-sm font-medium text-ink-700;
+  }
+
+  .card {
+    @apply rounded-lg border border-ink-100 bg-white;
+  }
+
+  .badge {
+    @apply inline-flex items-center rounded-sm px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wide;
+  }
+  .badge-brand {
+    @apply badge bg-brand-50 text-brand-700;
+  }
+  .badge-ink {
+    @apply badge bg-ink-100 text-ink-700;
+  }
+
+  .section-title {
+    @apply font-display text-xl font-bold text-ink sm:text-2xl;
+  }
+
+  .divider {
+    @apply h-px w-full bg-ink-100;
+  }
+
+  .prose-editorial {
+    @apply text-[1.075rem] leading-[1.75] text-ink-800;
+  }
+  .prose-editorial p {
+    @apply mb-5;
+  }
+  .prose-editorial h2 {
+    @apply mt-8 mb-3 font-display text-2xl font-bold text-ink;
+  }
+  .prose-editorial h3 {
+    @apply mt-6 mb-2 font-display text-xl font-bold text-ink;
+  }
+  .prose-editorial ul {
+    @apply mb-5 list-disc space-y-1 pl-6;
+  }
+  .prose-editorial ol {
+    @apply mb-5 list-decimal space-y-1 pl-6;
+  }
+  .prose-editorial blockquote {
+    @apply my-6 border-l-4 border-brand pl-5 font-display text-xl font-semibold italic text-ink-700;
+  }
+  .prose-editorial a {
+    @apply text-brand-700 underline underline-offset-2 hover:text-brand-600;
+  }
+  .prose-editorial img {
+    @apply mb-3 rounded-md;
+  }
+  .prose-editorial figcaption {
+    @apply -mt-2 mb-5 text-xs text-ink-400;
+  }
+}
+
+@layer utilities {
+  .line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .line-clamp-3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .line-clamp-4 {
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}

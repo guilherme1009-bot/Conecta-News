@@ -1,0 +1,17 @@
+{
+  "projectId": "72414337",
+  "functions": {
+    "ads-click": {
+      "hasChanged": false,
+      "hash": "68416eaa1f87290a74e3ce9d3f92a0806707d20272fbf75f3455e5449c29d01e"
+    },
+    "ads-serve": {
+      "hasChanged": false,
+      "hash": "13cf08417bdcd9b2e96188c3701c44a17467743c47b2b932c12f43c936ac0239"
+    },
+    "send-contact": {
+      "hasChanged": false,
+      "hash": "cdf902a4126f1e8219fac616526ec377ea7eb04bb6b6e87df2261c4d8ca244a2"
+    }
+  }
+}
